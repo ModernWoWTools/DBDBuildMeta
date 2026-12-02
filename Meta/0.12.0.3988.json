@@ -1,9 +1,9 @@
 [
   {
-    "name": "durabilityquality",
-    "displayName": "DurabilityQuality",
-    "dbdName": "DurabilityQuality.dbd",
-    "dbdUrl": "https://raw.githubusercontent.com/wowdev/WoWDBDefs/master/definitions/DurabilityQuality.dbd",
+    "name": "factiontemplate",
+    "displayName": "FactionTemplate",
+    "dbdName": "FactionTemplate.dbd",
+    "dbdUrl": "https://raw.githubusercontent.com/wowdev/WoWDBDefs/master/definitions/FactionTemplate.dbd",
     "layoutHashes": []
   },
   {
@@ -21,6 +21,20 @@
     "layoutHashes": []
   },
   {
+    "name": "startup_strings",
+    "displayName": "Startup_Strings",
+    "dbdName": "Startup_Strings.dbd",
+    "dbdUrl": "https://raw.githubusercontent.com/wowdev/WoWDBDefs/master/definitions/Startup_Strings.dbd",
+    "layoutHashes": []
+  },
+  {
+    "name": "durabilityquality",
+    "displayName": "DurabilityQuality",
+    "dbdName": "DurabilityQuality.dbd",
+    "dbdUrl": "https://raw.githubusercontent.com/wowdev/WoWDBDefs/master/definitions/DurabilityQuality.dbd",
+    "layoutHashes": []
+  },
+  {
     "name": "worldmapcontinent",
     "displayName": "WorldMapContinent",
     "dbdName": "WorldMapContinent.dbd",
@@ -32,20 +46,6 @@
     "displayName": "Cfg_Configs",
     "dbdName": "Cfg_Configs.dbd",
     "dbdUrl": "https://raw.githubusercontent.com/wowdev/WoWDBDefs/master/definitions/Cfg_Configs.dbd",
-    "layoutHashes": []
-  },
-  {
-    "name": "startup_strings",
-    "displayName": "Startup_Strings",
-    "dbdName": "Startup_Strings.dbd",
-    "dbdUrl": "https://raw.githubusercontent.com/wowdev/WoWDBDefs/master/definitions/Startup_Strings.dbd",
-    "layoutHashes": []
-  },
-  {
-    "name": "factiontemplate",
-    "displayName": "FactionTemplate",
-    "dbdName": "FactionTemplate.dbd",
-    "dbdUrl": "https://raw.githubusercontent.com/wowdev/WoWDBDefs/master/definitions/FactionTemplate.dbd",
     "layoutHashes": []
   }
 ]
